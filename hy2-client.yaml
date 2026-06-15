@@ -1,0 +1,15 @@
+server: 65.21.49.140:39000
+auth: d3c7c02a18fe9a8d83afeb614d8a1885
+tls:
+  sni: www.asus.com
+  insecure: true
+  pinSHA256: 13:5B:FA:21:FD:2A:15:78:56:B0:52:6E:68:27:03:00:EC:FB:74:53:97:96:BE:44:71:D0:2E:E8:B3:B8:2A:94
+obfs:
+  type: salamander
+  salamander:
+    password: 568ea7e99ec3e0a9b0bba466b7b3af5b
+bandwidth:
+  up: 20 mbps
+  down: 40 mbps
+socks5:
+  listen: 127.0.0.1:10815
